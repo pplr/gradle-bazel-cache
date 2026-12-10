@@ -7,7 +7,7 @@ kotlin = "2.4.20"
 #   Gradle 8.0 -> Kotlin 1.8.10   Gradle 8.5 -> 1.9.20   Gradle 9.x -> 2.x
 kotlinApi = "2.0"
 
-protobuf = "4.36.2"
+protobuf = "4.37.0"
 protobufPlugin = "0.10.0"
 grpc = "1.84.2"
 
